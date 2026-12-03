@@ -4,8 +4,8 @@ name: 'Lock Inactive Threads'
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '0 3 * * *'
+#  schedule:
+#    - cron: '0 3 * * *'
 
 permissions:
   issues: write
